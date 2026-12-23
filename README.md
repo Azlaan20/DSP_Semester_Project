@@ -5,6 +5,16 @@ Digital Signal Processing semester project at NUST College of E&ME (2024), with 
 Resting-state EEG is contaminated by power-line interference and drift, and most analyses need the classic frequency bands separately.
 This project designs the filters to do both in MATLAB, applies them to recorded EEG channels and checks the result in the time and frequency domains.
 
+## At a glance
+
+| | |
+|---|---|
+| **Goal** | Remove interference from EEG recordings and separate their frequency bands |
+| **My role** | Filter design and most of the code, in a team of three |
+| **Result** | Mains interference removed and each band isolated, checked by comparing spectra before and after |
+| **What I learned** | Designing MATLAB filters for real, noisy biosignals |
+| **Technology stack** | MATLAB, Signal Processing Toolbox |
+
 ## What was done
 
 - Loaded a resting-state EEG recording (`825_2_PD_REST.mat`, struct `EEG`) and inspected channels in time and frequency (FFT, PSD).

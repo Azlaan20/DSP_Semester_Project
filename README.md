@@ -7,6 +7,10 @@ Digital Signal Processing semester project at NUST College of E&ME (2024), with 
 Resting-state EEG is contaminated by power-line interference and drift, and most analyses need the classic frequency bands separately.
 This project designs the filters to do both in MATLAB, applies them to recorded EEG channels and checks the result in the time and frequency domains.
 
+![EEG channel and its spectrum before and after the notch filter](docs/notch.webp)
+
+*One channel and its spectrum before and after the notch filter, from the project report.*
+
 ## At a glance
 
 | | |
@@ -42,3 +46,7 @@ This project designs the filters to do both in MATLAB, applies them to recorded 
 ## Run it
 
 Open `Project.mlx` in MATLAB (R2021a or newer, Signal Processing Toolbox) and run all sections.
+
+## Licence
+
+No licence has been chosen, because the coursework has three authors. Please ask before reusing the code.

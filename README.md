@@ -2,6 +2,8 @@
 
 Digital Signal Processing semester project at NUST College of E&ME (2024), with Bilal Younas Chaudhary and Rana Abdullah Azhar.
 
+> **New in 2026:** [embedded-dsp-engine](https://github.com/Azlaan20/embedded-dsp-engine) is a separate C++ filter library for microcontrollers by Azlaan Ranjha, with a [browser demo](https://azlaan20.github.io/embedded-dsp-engine/). It uses no code or data from this project.
+
 Resting-state EEG is contaminated by power-line interference and drift, and most analyses need the classic frequency bands separately.
 This project designs the filters to do both in MATLAB, applies them to recorded EEG channels and checks the result in the time and frequency domains.
 

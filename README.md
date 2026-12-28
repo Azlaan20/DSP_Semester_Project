@@ -37,11 +37,16 @@ This project designs the filters to do both in MATLAB, applies them to recorded 
 
 - Applied the filters to selected channels and compared spectra before and after to confirm the line noise was removed and each band was isolated.
 
+## Limits
+
+- The filters run forwards and backwards over the whole recording. This works only afterwards, not on a live signal.
+- The effect was judged from spectra, without an error figure.
+
 ## Files
 
 - `Project.mlx`: MATLAB live script with the full processing chain and plots
 - `825_2_PD_REST.mat`: EEG recording used in the project
-- The written report is linked from my [portfolio](https://azlaan20.github.io/headstarterai.github.io/#work).
+- The written report is linked from my [portfolio](https://azlaan20.github.io/headstarterai.github.io/projects/eeg-filtering/).
 
 ## Run it
 
